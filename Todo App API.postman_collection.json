@@ -1,0 +1,147 @@
+{
+  "info": {
+    "_postman_id": "b6748695-d820-404c-939a-f10432484abb",
+    "name": "Todo App API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51828134",
+    "_collection_link": "https://go.postman.co/collection/51828134-b6748695-d820-404c-939a-f10432484abb?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Create Task",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"fields\": {\r\n    \"title\": {\r\n      \"stringValue\": \"Task created from Postman\"\r\n    },\r\n    \"completed\": {\r\n      \"booleanValue\": false\r\n    },\r\n    \"createdAt\": {\r\n      \"timestampValue\": \"2026-05-10T13:00:00Z\"\r\n    },\r\n    \"updatedAt\": {\r\n      \"timestampValue\": \"2026-05-10T13:00:00Z\"\r\n    }\r\n  }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://firestore.googleapis.com/v1/projects/todo-app-c02ce/databases/(default)/documents/tasks?key=AIzaSyAt2rn35OWZcOvi_68kT1RmVsrIe-hv1do",
+          "protocol": "https",
+          "host": [
+            "firestore",
+            "googleapis",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "projects",
+            "todo-app-c02ce",
+            "databases",
+            "(default)",
+            "documents",
+            "tasks"
+          ],
+          "query": [
+            {
+              "key": "key",
+              "value": "AIzaSyAt2rn35OWZcOvi_68kT1RmVsrIe-hv1do"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get All Tasks",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://firestore.googleapis.com/v1/projects/todo-app-c02ce/databases/(default)/documents/tasks?key=YOUR_API_KEY",
+          "protocol": "https",
+          "host": [
+            "firestore",
+            "googleapis",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "projects",
+            "todo-app-c02ce",
+            "databases",
+            "(default)",
+            "documents",
+            "tasks"
+          ],
+          "query": [
+            {
+              "key": "key",
+              "value": "YOUR_API_KEY"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Task",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"fields\": {\r\n    \"title\": {\r\n      \"stringValue\": \"Task updated from Postman\"\r\n    },\r\n    \"completed\": {\r\n      \"booleanValue\": true\r\n    },\r\n    \"updatedAt\": {\r\n      \"timestampValue\": \"2026-05-13T00:50:00Z\"\r\n    }\r\n  }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://firestore.googleapis.com/v1/projects/todo-app-c02ce/databases/(default)/documents/tasks/G1Iuy2gIRPwrYlvXZQxf",
+          "protocol": "https",
+          "host": [
+            "firestore",
+            "googleapis",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "projects",
+            "todo-app-c02ce",
+            "databases",
+            "(default)",
+            "documents",
+            "tasks",
+            "G1Iuy2gIRPwrYlvXZQxf"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete Task",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://firestore.googleapis.com/v1/projects/todo-app-c02ce/databases/(default)/documents/tasks/G1Iuy2gIRPwrYlvXZQxf",
+          "protocol": "https",
+          "host": [
+            "firestore",
+            "googleapis",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "projects",
+            "todo-app-c02ce",
+            "databases",
+            "(default)",
+            "documents",
+            "tasks",
+            "G1Iuy2gIRPwrYlvXZQxf"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
